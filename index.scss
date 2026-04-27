@@ -1,0 +1,18 @@
+@import "./mixin.scss";
+@import "./nav.scss";
+@import "./header.scss";
+@import "./section.scss";
+@import "./section-1";
+@import "./contact.scss";
+@import "./contact-1";
+
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+body{
+    width: 100%;
+    font-family: "Inter", sans-serif;
+    background-color: #282828;
+}

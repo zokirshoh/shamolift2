@@ -1,0 +1,368 @@
+nav {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 40px;
+  padding: 16px 96px;
+}
+nav .links a {
+  text-decoration: none;
+  margin-left: 40px;
+  font-weight: 600;
+  font-size: 20px;
+  line-height: 140%;
+  letter-spacing: 0%;
+  color: #FFFFFF;
+}
+nav .links button {
+  margin-left: 56px;
+  padding: 14.5px 32px;
+  width: 159px;
+  height: 54px;
+  border-radius: 10px;
+  font-weight: 700;
+  font-size: 18px;
+  line-height: 140%;
+  letter-spacing: 0%;
+  color: #111111;
+  border: none;
+  background: linear-gradient(139.94deg, #5c5c5c 1.86%, #cdcbcb 44.24%, #5c5c5c 96.52%);
+}
+
+header {
+  background-image: url("/images/Rectangle 82 (1).png");
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+  width: 1515px;
+  height: 700px;
+  padding: 105px 202px;
+}
+header .text {
+  padding: 40px;
+  width: 718px;
+  background: rgba(255, 255, 255, 0.1490196078);
+  backdrop-filter: blur(10px);
+  height: 490px;
+  border-radius: 20px;
+}
+header .text h1 {
+  font-weight: 700;
+  font-size: 80px;
+  line-height: 140%;
+  letter-spacing: 0%;
+  color: #ffffff;
+}
+header .text p {
+  font-weight: 500;
+  font-size: 24px;
+  line-height: 140%;
+  letter-spacing: 0%;
+  color: #ffffff;
+  margin-top: 16px;
+}
+header .text button {
+  margin-top: 16px;
+  font-weight: 700;
+  font-size: 17px;
+  line-height: 140%;
+  letter-spacing: 0%;
+  color: #111111;
+  display: flex;
+  padding: 14.5px 32px;
+  width: 276px;
+  height: 54px;
+  border-radius: 10px;
+  border: none;
+  background: linear-gradient(139.94deg, #5c5c5c 1.86%, #cdcbcb 44.24%, #5c5c5c 96.52%);
+}
+
+section .two {
+  padding: 96px 140px;
+}
+section .two .lifts {
+  gap: 24px;
+  display: flex;
+  align-items: center;
+}
+section .two .lifts .text h2 {
+  font-weight: 700;
+  font-size: 56px;
+  line-height: 140%;
+  letter-spacing: 0%;
+  color: #ffffff;
+  margin-top: -15px;
+}
+section .two .lifts .text p {
+  font-weight: 500;
+  font-size: 18px;
+  line-height: 140%;
+  letter-spacing: 0%;
+  color: rgba(255, 255, 255, 0.8);
+  margin-top: 24px;
+}
+section .two .lift {
+  display: flex;
+  align-items: center;
+  margin-top: 80px;
+  gap: 24px;
+}
+section .two .lift p {
+  font-weight: 500;
+  font-size: 18px;
+  line-height: 140%;
+  letter-spacing: 0%;
+  color: rgba(255, 255, 255, 0.8);
+}
+section h1 {
+  font-weight: 700;
+  font-size: 56px;
+  line-height: 140%;
+  letter-spacing: 0%;
+  color: #ffffff;
+  text-align: center;
+  margin-top: 40px;
+}
+section .reklam {
+  padding: 64px 96px;
+  margin-top: -50px;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+}
+section .reklam .photo {
+  margin-top: 64px;
+  padding: 16px;
+  border: 1px solid rgba(255, 255, 255, 0.5019607843);
+  width: 400px;
+  height: 512px;
+  border-radius: 20px;
+  border-width: 1px;
+}
+section .reklam .photo h3 {
+  font-weight: 700;
+  font-size: 30px;
+  line-height: 140%;
+  letter-spacing: 0%;
+  color: #ffffff;
+  margin-top: 24px;
+}
+section .reklam .photo button {
+  padding: 14.5px 130.5px;
+  margin-top: 24px;
+  border: none;
+  font-weight: 700;
+  font-size: 18px;
+  line-height: 140%;
+  letter-spacing: 0%;
+  color: #111111;
+  width: 368px;
+  height: 54px;
+  border-radius: 10px;
+  background: linear-gradient(139.94deg, #5c5c5c 1.86%, #cdcbcb 44.24%, #5c5c5c 96.52%);
+}
+
+.kluch h1 {
+  margin-top: 140px;
+  text-align: center;
+  font-weight: 700;
+  font-size: 56px;
+  line-height: 140%;
+  letter-spacing: 0%;
+  color: #ffffff;
+}
+.kluch .container8 {
+  padding: 63px 93px;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+}
+.kluch .container8 .pro {
+  margin-top: 40px;
+  padding: 16px;
+  border: 1px solid rgba(255, 255, 255, 0.5019607843);
+  width: 402px;
+  height: 270px;
+  border-radius: 20px;
+  border-width: 1px;
+}
+.kluch .container8 .pro h4 {
+  font-weight: 700;
+  font-size: 24px;
+  line-height: 140%;
+  letter-spacing: 0%;
+  color: #ffffff;
+  margin-top: 8px;
+}
+.kluch .container8 .pro p {
+  font-weight: 500;
+  font-size: 16px;
+  line-height: 140%;
+  letter-spacing: 0%;
+  color: rgba(255, 255, 255, 0.8);
+  margin-top: 8px;
+}
+.kluch .tops {
+  width: 1515px;
+  height: 246px;
+  background: rgba(255, 255, 255, 0.1019607843);
+}
+.kluch .tops h1 {
+  padding-top: 48px;
+}
+.kluch .tops .soshial {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 56px;
+  margin-top: 40px;
+}
+.kluch .tops .soshial button {
+  width: 189px;
+  height: 54px;
+  border-radius: 10px;
+  border: none;
+  font-weight: 700;
+  font-size: 18px;
+  line-height: 140%;
+  letter-spacing: 0%;
+  color: #111111;
+  background: linear-gradient(139.94deg, #5c5c5c 1.86%, #cdcbcb 44.24%, #5c5c5c 96.52%);
+}
+
+.contact h1 {
+  text-align: center;
+  margin-top: 140px;
+  font-weight: 700;
+  font-size: 56px;
+  line-height: 140%;
+  letter-spacing: 0%;
+  color: #FFFFFF;
+}
+.contact .imgess {
+  padding: 64px 146px;
+}
+.contact .imgess .invest .door {
+  position: relative;
+  top: -100px;
+  right: 24px;
+}
+.contact .imgess .invest .elektr {
+  position: relative;
+  left: 24px;
+  top: -100px;
+}
+.contact .imgess .invest .lift-cod {
+  position: relative;
+  right: 24px;
+  top: -100;
+}
+.contact .imgess .invest .white-lift {
+  position: relative;
+  top: -60px;
+}
+.contact .imgess .invest .miror-lift {
+  position: relative;
+  left: 24px;
+  top: -160px;
+}
+.contact .imgess .invest .elektr-lift {
+  position: relative;
+  right: 24px;
+  top: -50px;
+}
+.contact .imgess .invest .door-lift {
+  position: relative;
+  top: -50px;
+}
+.contact .imgess .invest .window-lift {
+  position: relative;
+  left: 24px;
+  top: -100px;
+}
+
+.emails {
+  display: flex;
+}
+.emails .text19 {
+  padding: 60px 116px;
+}
+.emails .text19 h2 {
+  font-weight: 700;
+  font-size: 40px;
+  line-height: 140%;
+  letter-spacing: 0%;
+  color: #ffffff;
+}
+.emails .text19 h6 {
+  margin-top: 32px;
+  font-weight: 500;
+  font-size: 16px;
+  line-height: 140%;
+  letter-spacing: 0%;
+  color: #ffffff;
+}
+.emails .text19 h6 span {
+  color: blue;
+}
+.emails .text19 input {
+  padding: 16px;
+  font-weight: 500;
+  font-size: 20px;
+  line-height: 140%;
+  letter-spacing: 0%;
+  color: #afafaf;
+  height: 53px;
+  width: 612px;
+  border-radius: 5px;
+  border: none;
+}
+.emails .text19 .big {
+  font-weight: 500;
+  font-size: 20px;
+  line-height: 140%;
+  letter-spacing: 0%;
+  color: #afafaf;
+  padding: 16px;
+  width: 612px;
+  height: 100px;
+  border-radius: 5px;
+  border: none;
+}
+.emails .text19 button {
+  margin-top: 32px;
+  font-weight: 700;
+  font-size: 16px;
+  line-height: 140%;
+  letter-spacing: 0%;
+  color: #111111;
+  display: flex;
+  padding: 14.5px 32px;
+  border: none;
+  width: 262px;
+  height: 54px;
+  border-radius: 10px;
+  background: linear-gradient(139.94deg, #5c5c5c 1.86%, #cdcbcb 44.24%, #5c5c5c 96.52%);
+}
+.emails .text19 .calls {
+  margin-top: 32px;
+}
+.emails .text19 .calls span {
+  font-weight: 500;
+  font-size: 20px;
+  line-height: 140%;
+  letter-spacing: 0%;
+  color: #FFFFFF;
+}
+
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+body {
+  width: 100%;
+  font-family: "Inter", sans-serif;
+  background-color: #282828;
+}
+
+/*# sourceMappingURL=index.css.map */

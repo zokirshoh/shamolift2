@@ -1,0 +1,54 @@
+.kluch {
+  h1 {
+    margin-top: 140px;
+    text-align: center;
+    @include font(700, 56px, 0%, #ffffff);
+  }
+  .container8 {
+    padding: 63px 93px;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    .pro {
+      margin-top: 40px;
+      padding: 16px;
+      border: 1px solid #ffffff80;
+      width: 402px;
+      height: 270px;
+      border-radius: 20px;
+      border-width: 1px;
+      h4 {
+        @include font(700, 24px, 0%, #ffffff);
+        margin-top: 8px;
+      }
+      p {
+        @include font(500, 16px, 0%, #ffffffcc);
+        margin-top: 8px;
+      }
+    }
+  }
+  .tops {
+    width: 1515px;
+    height: 246px;
+    background: #ffffff1a;
+    h1 {
+      padding-top: 48px;
+    }
+    .soshial {
+      @include flex(center, center, 56px);
+      margin-top: 40px;
+      button {
+        width: 189px;
+        height: 54px;
+        border-radius: 10px;
+        border: none;
+        @include font(700, 18px, 0%, #111111);
+        background: linear-gradient(
+          139.94deg,
+          #5c5c5c 1.86%,
+          #cdcbcb 44.24%,
+          #5c5c5c 96.52%
+        );
+      }
+    }
+  }
+}

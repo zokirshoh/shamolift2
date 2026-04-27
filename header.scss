@@ -1,0 +1,40 @@
+header {
+  background-image: url("/images/Rectangle\ 82\ \(1\).png");
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+  width: 1515px;
+  height: 700px;
+  padding: 105px 202px;
+  .text {
+    padding: 40px;
+    width: 718px;
+    background: #ffffff26;
+    backdrop-filter: blur(10px);
+    height: 490px;
+    border-radius: 20px;
+    h1 {
+      @include font(700, 80px, 0%, #ffffff);
+    }
+    p {
+      @include font(500, 24px, 0%, #ffffff);
+      margin-top: 16px;
+    }
+    button {
+      margin-top: 16px;
+      @include font(700, 17px, 0%, #111111);
+      display: flex;
+      padding: 14.5px 32px;
+      width: 276px;
+      height: 54px;
+      border-radius: 10px;
+      border: none;
+      background: linear-gradient(
+        139.94deg,
+        #5c5c5c 1.86%,
+        #cdcbcb 44.24%,
+        #5c5c5c 96.52%
+      );
+    }
+  }
+}

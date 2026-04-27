@@ -1,0 +1,54 @@
+.emails {
+    display: flex;
+  .text19 {
+    padding: 60px 116px;
+    h2 {
+      @include font(700, 40px, 0%, #ffffff);
+    }
+    h6 {
+      margin-top: 32px;
+      @include font(500, 16px, 0%, #ffffff);
+      span {
+        color: blue;
+      }
+    }
+    input {
+      padding: 16px;
+      @include font(500, 20px, 0%, #afafaf);
+      height: 53px;
+      width: 612px;
+      border-radius: 5px;
+      border: none;
+    }
+    .big {
+      @include font(500, 20px, 0%, #afafaf);
+      padding: 16px;
+      width: 612px;
+      height: 100px;
+      border-radius: 5px;
+      border: none;
+    }
+    button {
+      margin-top: 32px;
+      @include font(700, 16px, 0%, #111111);
+      display: flex;
+      padding: 14.5px 32px;
+      border: none;
+      width: 262px;
+      height: 54px;
+      border-radius: 10px;
+      background: linear-gradient(
+        139.94deg,
+        #5c5c5c 1.86%,
+        #cdcbcb 44.24%,
+        #5c5c5c 96.52%
+      );
+    }
+    .calls{
+        margin-top: 32px;
+        span{
+            @include font(500, 20px, 0%, #FFFFFF);
+        }
+    }
+  }
+}

@@ -1,0 +1,68 @@
+section {
+  .two {
+    padding: 96px 140px;
+    .lifts {
+      gap: 24px;
+      display: flex;
+      align-items: center;
+      .text {
+        h2 {
+          @include font(700, 56px, 0%, #ffffff);
+          margin-top: -15px;
+        }
+        p {
+          @include font(500, 18px, 0%, #ffffffcc);
+          margin-top: 24px;
+        }
+      }
+    }
+    .lift {
+      display: flex;
+      align-items: center;
+      margin-top: 80px;
+      gap: 24px;
+      p {
+        @include font(500, 18px, 0%, #ffffffcc);
+      }
+    }
+  }
+  h1 {
+    @include font(700, 56px, 0%, #ffffff);
+    text-align: center;
+    margin-top: 40px;
+  }
+  .reklam {
+    padding: 64px 96px;
+    margin-top: -50px;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    .photo {
+      margin-top: 64px;
+      padding: 16px;
+      border: 1px solid #ffffff80;
+      width: 400px;
+      height: 512px;
+      border-radius: 20px;
+      border-width: 1px;
+      h3 {
+        @include font(700, 30px, 0%, #ffffff);
+        margin-top: 24px;
+      }
+      button {
+        padding: 14.5px 130.5px;
+        margin-top: 24px;
+        border: none;
+        @include font(700, 18px, 0%, #111111);
+        width: 368px;
+        height: 54px;
+        border-radius: 10px;
+        background: linear-gradient(
+          139.94deg,
+          #5c5c5c 1.86%,
+          #cdcbcb 44.24%,
+          #5c5c5c 96.52%
+        );
+      }
+    }
+  }
+}

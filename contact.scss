@@ -1,0 +1,50 @@
+.contact{
+    h1{
+        text-align: center;
+        margin-top: 140px;
+        @include font(700, 56px, 0%, #FFFFFF);
+    }
+    .imgess{
+        padding: 64px 146px;
+        .invest{
+            .door{
+                position: relative;
+                top: -100px;
+                right: 24px;
+            }
+            .elektr{
+                position: relative;
+                left: 24px;
+                top: -100px;
+            }
+            .lift-cod{
+                position: relative;
+                right: 24px;
+                top: -100;
+            }
+            .white-lift{
+                position: relative;
+                top: -60px;
+            }
+            .miror-lift{
+                position: relative;
+                left: 24px;
+                top: -160px;
+            }
+            .elektr-lift{
+                position: relative;
+                right: 24px;
+                top: -50px;
+            }
+            .door-lift{
+                position: relative;
+                top: -50px;
+            }
+            .window-lift{
+                position: relative;
+                left: 24px;
+                top: -100px;
+            }
+        }
+    }
+}
